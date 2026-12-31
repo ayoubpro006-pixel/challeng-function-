@@ -6,6 +6,5 @@ def calculation(a, b):
 
 
 somme, difference = calculation(12, 5)
-
-print("Somme :", somme)
-print("Difference :", difference)
+print("resultat:")
+print( f" ({somme} : {difference})")
